@@ -5,7 +5,7 @@
     "language": "csharp",
     "framework": "aspnet-core",
     "orm": "entity-framework-core",
-    "database": "mysql",
+    "database": "postgresql",
     "validation": "fluent-validation",
     "auth": "jwt-bcrypt",
     "messaging": "none",
