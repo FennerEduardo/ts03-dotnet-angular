@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "cliVersion": "3.2.2",
+  "cliVersion": "3.3.0",
   "features": {
     "features/dotnet_saga_execution.feature": {
       "checksum": "607a9465950b57bfb6ec8acbe151354db67c13a733e3b175cfff4f117104aee7",
@@ -25,9 +25,9 @@
     {
       "filePath": ".env.example",
       "type": "config",
-      "checksum": "8d64c3db798ff966b1bc8d6dfa1176b1c92b1e8aacdba27322f81dba9f4f6f75",
+      "checksum": "162bf756309929778d68acce86922be6395064f49f1badca5e5c1df4972f357f",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-03T13:48:29.929Z"
     },
     {
       "filePath": "ADR-001-architecture-decisions.md",
@@ -67,9 +67,9 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "af55c91b92c5ac025d931021adb7799bc0079b90212515204c7857c61ecb46ce",
+      "checksum": "d2b22a345b9de9679a2dd1ac0e31814e847a7e1c58f703054f34fa014b6e2aa0",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-03T13:48:29.929Z"
     },
     {
       "filePath": "Dockerfile",
@@ -347,9 +347,9 @@
     {
       "filePath": "src/Runtime/InboxConsumer.cs",
       "type": "test",
-      "checksum": "d305cd9257806656dcec278a4ca49f76d749e78f84be207358985fdf0ef026c6",
+      "checksum": "7ab8e78659e4932ae0fddbb267c48cb8c31c6b8804ef4a246e4db075a841577e",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-03T13:48:29.929Z"
     },
     {
       "filePath": "src/Runtime/OutboxRelay.cs",
