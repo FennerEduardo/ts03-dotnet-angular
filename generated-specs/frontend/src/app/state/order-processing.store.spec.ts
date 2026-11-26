@@ -23,4 +23,13 @@ describe('OrderProcessingStore', () => {
     await store.execute('agg-1', 'process_order');
     expect(store.error()).toBe('Command id is required');
   });
+
+  it('loads the items the API reads', async () => {
+    const list = vi.fn().mockResolvedValue({ items: [{ id: 'agg-1', state: 'PENDING', version: 1 }], page: 1, size: 20, total: 1 });
+    TestBed.configureTestingModule({ providers: [provideZonelessChangeDetection(), { provide: ORDER_PROCESSING_CLIENT, useValue: { list } }] });
+    const store = TestBed.inject(OrderProcessingStore);
+    await store.load();
+    expect(store.items().map(i => i.id)).toEqual(['agg-1']);
+    expect(store.total()).toBe(1);
+  });
 });

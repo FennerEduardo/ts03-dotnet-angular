@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "cliVersion": "3.3.0",
+  "cliVersion": "3.5.0",
   "features": {
     "features/dotnet_saga_execution.feature": {
       "checksum": "607a9465950b57bfb6ec8acbe151354db67c13a733e3b175cfff4f117104aee7",
@@ -107,11 +107,18 @@
       "generatedAt": "2026-10-30T20:47:57.550Z"
     },
     {
+      "filePath": "frontend/src/app/api/auth.ts",
+      "type": "test",
+      "checksum": "a4e7c3ed3379c028c1e83060f5f2ac72105a8ef10f632436928f5d7ce64e2151",
+      "feature": "features/dotnet_saga_execution.feature",
+      "generatedAt": "2026-11-26T12:42:10.758Z"
+    },
+    {
       "filePath": "frontend/src/app/api/order-processing-client.spec.ts",
       "type": "test",
-      "checksum": "bb151b935aebced3908962931c4d9da0a1fe7f84157c8ab4e7f478afa3bbef9b",
+      "checksum": "ab61a74158007d00f4409f8cf67970ee20f2df8255fa980e8735e96ecbf1a031",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "frontend/src/app/api/order-processing-client.token.ts",
@@ -123,30 +130,30 @@
     {
       "filePath": "frontend/src/app/api/order-processing-client.ts",
       "type": "test",
-      "checksum": "fcdb2399420adf3e554ce34bb1eb5f8ceb2586ea46afd000ff5b4af1e5c7c849",
+      "checksum": "75db9e55d90fd34934c861d7d74873a65164dd73cfb91bd5c99317bb2f42f570",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "frontend/src/app/app.component.ts",
       "type": "test",
-      "checksum": "cc309b1694ce46603cb06bbe02a9cd578e9300d76b155de3285350cc15cc5969",
+      "checksum": "47ad528e4991f8397251eec1b967d10a39b2e1191d76688aa31cb6691a57ecdd",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "frontend/src/app/order-processing-panel.component.spec.ts",
       "type": "test",
-      "checksum": "8cbe1e238165d9a95a74547f4695737fbcdeb7277236a8da368d954aac8c37c3",
+      "checksum": "0e6881ce9a84162b382212006973df6f817cd4ad346a4fc47be87d93a7ae63b9",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "frontend/src/app/order-processing-panel.component.ts",
       "type": "test",
-      "checksum": "cc63c76733e98c202dc22d5b19a3aa9bec4f17f7f52322bdfa651192f0c323f6",
+      "checksum": "55d494218f69855be9da7a4fac919b77ad1d60fda3cacdb49fcb82d5e8a9d2b9",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "frontend/src/app/realtime/realtime.service.ts",
@@ -156,18 +163,25 @@
       "generatedAt": "2026-10-25T05:07:46.180Z"
     },
     {
+      "filePath": "frontend/src/app/sign-in.component.ts",
+      "type": "test",
+      "checksum": "651d35ac462e9553c9e887537a593fe9e2ac29e2b489e53a2d2932cc669982e3",
+      "feature": "features/dotnet_saga_execution.feature",
+      "generatedAt": "2026-11-26T12:42:10.758Z"
+    },
+    {
       "filePath": "frontend/src/app/state/order-processing.store.spec.ts",
       "type": "test",
-      "checksum": "9ac41d3a61e0aab3d92242755e987a9d070aa326d951d83e8a2e5846d1b01fc9",
+      "checksum": "9e9357cfeab68959d9961337291c216a36869b1493dda36d2e6c2fa05b9c67aa",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "frontend/src/app/state/order-processing.store.ts",
       "type": "test",
-      "checksum": "e82301a8d236d8471149c8190c268bd6d2c7ed5c21cfb801e6bf1269de255f2c",
+      "checksum": "74fd5d90342c98a191ec215ed57356786462b831a55ff93062a89cd3534f028b",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "frontend/src/index.html",
@@ -256,16 +270,16 @@
     {
       "filePath": "src/Api/Auth/JwtTenant.cs",
       "type": "test",
-      "checksum": "fa3f2da2527849ec06204f5ea8ae80e851dbc849b34ef333215afe632841eb56",
+      "checksum": "4a8fa070b7a72c624da07d86c775b0b5488c10ca5a6b74fb7149da0c946e9127",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "src/Api/OrderProcessingEndpoints.cs",
       "type": "test",
-      "checksum": "590672d7125a6497e2f844da3ec5128312b8d5ae7b9f8c2037209c330fae6b64",
+      "checksum": "11bae4e99e9a61c79dd3ef9cb29f242ec23a71c61d389c6f545574874db2ab38",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "src/Api/Program.cs",
@@ -291,9 +305,9 @@
     {
       "filePath": "src/Domain/Kernel/DomainValidationException.cs",
       "type": "test",
-      "checksum": "ee99fb404287b5b104b52f9c66929cc30f13609f4dbfc58c196e5b7191368e5d",
+      "checksum": "d450b639731609c4743b70b4813a20716a68faa5b2ca371b17e0715f25a56ade",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "src/Domain/Kernel/OrderProcessingAggregate.cs",
@@ -324,6 +338,13 @@
       "generatedAt": "2026-10-25T05:07:46.180Z"
     },
     {
+      "filePath": "src/Runtime/Accounts.cs",
+      "type": "test",
+      "checksum": "3d6439524afbac3834d46f6f428686c5d7581307b9dad861633c11f2f4195611",
+      "feature": "features/dotnet_saga_execution.feature",
+      "generatedAt": "2026-11-26T12:42:10.758Z"
+    },
+    {
       "filePath": "src/Runtime/Brokers.cs",
       "type": "test",
       "checksum": "c81a353a74b0ae3e546c165e7acf8469820475afbca0ed84fbaf3e7933f230c7",
@@ -333,9 +354,9 @@
     {
       "filePath": "src/Runtime/CommandService.cs",
       "type": "test",
-      "checksum": "0d16ecb51d8f502333a63c34bf552db157b37490aaba04f9dca35f375ca45b9f",
+      "checksum": "2657d84aa364e68dc0f2843332e4f4253d5186ce4da74c4c9e87655b795ce51b",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "src/Runtime/Connections.cs",
@@ -343,6 +364,13 @@
       "checksum": "0f1e0ee64b09dacbfbdb1a7cb53cbe8db9f798db7f34dbc393855e9261a8e372",
       "feature": "features/dotnet_saga_execution.feature",
       "generatedAt": "2026-10-25T05:07:46.180Z"
+    },
+    {
+      "filePath": "src/Runtime/Contract.cs",
+      "type": "test",
+      "checksum": "5960c58cbca6247cf06c6bbfbab56b133bd0ba0f5c65ae227c48d4c939b8385d",
+      "feature": "features/dotnet_saga_execution.feature",
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "src/Runtime/InboxConsumer.cs",
@@ -368,9 +396,9 @@
     {
       "filePath": "src/Runtime/Schema.cs",
       "type": "test",
-      "checksum": "f0c321d2d76b19985810a0828a1fb6212826ed0b379ff97151d44fc4a38ebd5c",
+      "checksum": "b9c0e51572a218f87d8d53382cb014dfd320ec8923b03aceb8893e69facd4dc4",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "src/Runtime/Telemetry.cs",
@@ -389,9 +417,9 @@
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/Api/OrderProcessingHttpTests.cs",
       "type": "test",
-      "checksum": "782405f7406f976de4c1b382438244ba129b2ae7a287a46c39c01c60c2880105",
+      "checksum": "40f583adb43c4a815d548d8f946aea96b877033f407887cf578167693ef257ad",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/Domain/OrderProcessingAggregateTests.cs",
@@ -410,9 +438,9 @@
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/Runtime/RuntimeIntegrationTests.cs",
       "type": "test",
-      "checksum": "38f1bb43560d434cd315e200b95a7159b7088f4ca1af380e43fad65d77d3cb17",
+      "checksum": "53803ce98ffc6f6fb928d1e698370074d93536c5f408416a3639e10f27297745",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/Steps/OrderProcessingStepDefinitions.cs",
@@ -424,16 +452,16 @@
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/transactionalsystemdotnetangular.Tests.csproj",
       "type": "test",
-      "checksum": "0f05a3b3381a179d40b8e1be0bd13c624a0cf918afea8bb98a3b738b679c80a4",
+      "checksum": "f57ee5cf3238d501dec3a29a26f8577f23f4658eb52cd81b4fca13842aa7c6c6",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "transactional-system-dotnet-angular.csproj",
       "type": "config",
-      "checksum": "992dc9106700e4f7d0265e0dad07362b42766630b6ebac3479620dd2edf6599c",
+      "checksum": "0ba7e8452bc42509218ba2350ff36872e524e27893fb5ce855454583cc9c218e",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "validate.sh",
