@@ -9,11 +9,11 @@ Project requiring structured implementation matching Gherkin specification.
 ## Decisions
 - **Architecture Style**: Monolith Architecture (MVC / Monolithic) (monolith)
 - **Primary Backend Language**: csharp
-- **Backend Framework**: aspnet-core (.NET 8.0 / 9.0 / 10.0)
-- **ORM / Persistence**: entity-framework-core (Microsoft.EntityFrameworkCore 8.0/9.0/10.0)
-- **Validation**: fluent-validation (FluentValidation 11.9)
+- **Backend Framework**: aspnet-core (.NET 10.0 (net10.0))
+- **ORM / Persistence**: entity-framework-core (Microsoft.EntityFrameworkCore 10.0)
+- **Validation**: fluent-validation (FluentValidation 11.11)
 - **Authentication**: jwt-bcrypt (bcrypt cost factor 12, JWT TTL 3600s)
-- **Backend Testing Framework**: xunit (xunit 2.7.0)
+- **Backend Testing Framework**: xunit (xunit 2.9.2)
 - **Frontend Framework**: angular
 - **Frontend Language**: javascript
 - **Frontend Bundler**: vite

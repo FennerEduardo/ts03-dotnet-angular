@@ -1,11 +1,11 @@
 {
   "version": "2",
-  "cliVersion": "3.6.0",
+  "cliVersion": "3.7.0",
   "features": {
     "features/dotnet_saga_execution.feature": {
       "checksum": "607a9465950b57bfb6ec8acbe151354db67c13a733e3b175cfff4f117104aee7",
       "contracts": {
-        "contracts/dotnet-saga-execution/ADR-OrderProcessing.md": "7106024e13eb8669116b79cbbf0a80113a61e23d9c40488f9691f235f227e0fa",
+        "contracts/dotnet-saga-execution/ADR-OrderProcessing.md": "039f9699e2156f64fc39169844cef984fa8027fc2cfcd1031c01a827f1fc2710",
         "contracts/dotnet-saga-execution/openapi.json": "574355bc44c10b7c4c875af6418e923429c56576755b58fdb2a9b77126f06dd6",
         "openapi.json": "f66be9eadad98103354d82a57de2c67e8d2ca9a799cf4a8b264e9026a19eba42",
         "contracts/dotnet-saga-execution/asyncapi.json": "a5935cf4ad430a6f68b173b8f9e6c53bab4a37368f612b72094a6b0a5e739a16",
@@ -32,9 +32,9 @@
     {
       "filePath": "ADR-001-architecture-decisions.md",
       "type": "other",
-      "checksum": "7106024e13eb8669116b79cbbf0a80113a61e23d9c40488f9691f235f227e0fa",
+      "checksum": "039f9699e2156f64fc39169844cef984fa8027fc2cfcd1031c01a827f1fc2710",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-12-01T23:27:26.230Z"
     },
     {
       "filePath": "asyncapi.json",
@@ -46,9 +46,9 @@
     {
       "filePath": "contracts/dotnet-saga-execution/ADR-OrderProcessing.md",
       "type": "other",
-      "checksum": "7106024e13eb8669116b79cbbf0a80113a61e23d9c40488f9691f235f227e0fa",
+      "checksum": "039f9699e2156f64fc39169844cef984fa8027fc2cfcd1031c01a827f1fc2710",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-12-01T23:27:26.230Z"
     },
     {
       "filePath": "contracts/dotnet-saga-execution/asyncapi.json",
@@ -67,16 +67,16 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "d2b22a345b9de9679a2dd1ac0e31814e847a7e1c58f703054f34fa014b6e2aa0",
+      "checksum": "0085ef53a1ce3de3c0d92850726da4845e69bb65343e8589cf6f8447ae0a7c08",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-11-03T13:48:29.929Z"
+      "generatedAt": "2026-12-01T23:27:26.230Z"
     },
     {
       "filePath": "Dockerfile",
       "type": "test",
-      "checksum": "6ec3baaf70fd3f8bd64d3fcba272c6f1ea5312dab2c31479f0411c44048b52ff",
+      "checksum": "fa6507f81dd2cc37d7a6b2d01f0bfee731d07234bfbfa46e2a4346dd78d24117",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-12-01T23:27:26.230Z"
     },
     {
       "filePath": "features/dotnet_saga_execution.feature",
@@ -284,9 +284,9 @@
     {
       "filePath": "src/Api/Problems.cs",
       "type": "test",
-      "checksum": "078e9fd58ab7352d189bfcfbf2455b16c5b8454342d934371a0a536bbb07f6fd",
+      "checksum": "3d40565cead267279481d754c1a519199739285ed88aaf4b4bc6caac47efe31b",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-11-28T09:47:06.778Z"
+      "generatedAt": "2026-12-01T23:27:26.230Z"
     },
     {
       "filePath": "src/Api/Program.cs",
@@ -480,16 +480,16 @@
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/transactionalsystemdotnetangular.Tests.csproj",
       "type": "test",
-      "checksum": "f57ee5cf3238d501dec3a29a26f8577f23f4658eb52cd81b4fca13842aa7c6c6",
+      "checksum": "9ba7a10ac50f76282906f4a603fc8905b6815bf9694b7e57ab887b75637cb429",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-11-26T12:42:10.758Z"
+      "generatedAt": "2026-12-01T23:27:26.230Z"
     },
     {
       "filePath": "transactional-system-dotnet-angular.csproj",
       "type": "config",
-      "checksum": "0ba7e8452bc42509218ba2350ff36872e524e27893fb5ce855454583cc9c218e",
+      "checksum": "17469900012e123a48d2d8712c798ba59d7282f9c42406a1e7c500c155e7a493",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-11-26T12:42:10.758Z"
+      "generatedAt": "2026-12-01T23:27:26.230Z"
     },
     {
       "filePath": "validate.sh",
