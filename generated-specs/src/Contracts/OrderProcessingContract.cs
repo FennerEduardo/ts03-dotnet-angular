@@ -85,34 +85,9 @@ public record GetOrderProcessingQuery(
     Guid TenantId
 );
 
+// R-15 (3.7.0): Domain aggregate lives solely in src/Domain/Kernel/OrderProcessingAggregate.cs.
 // --------------------------------------------------------------------------
-// 4. Strongly-Typed Domain Repository Port
-// --------------------------------------------------------------------------
-public interface IOrderProcessingRepository
-{
-    Task<OrderProcessingAggregate?> FindByIdAsync(Guid id);
-    Task SaveAsync(OrderProcessingAggregate entity);
-    Task DeleteAsync(Guid id);
-}
-
-public class OrderProcessingAggregate : AggregateRoot<Guid>
-{
-    public string ReferenceCode { get; private set; } = string.Empty;
-    public decimal Amount { get; private set; }
-
-    public OrderProcessingAggregate() { }
-
-    public OrderProcessingAggregate(Guid id, string referenceCode, decimal amount)
-    {
-        Id = id;
-        ReferenceCode = referenceCode;
-        Amount = amount;
-        ApplyChange(new OrderProcessingProcessedEvent(Guid.NewGuid(), DateTime.UtcNow, Id, $"Created OrderProcessing"));
-    }
-}
-
-// --------------------------------------------------------------------------
-// 5. Application Event Publisher Port
+// 4. Application Event Publisher Port
 // --------------------------------------------------------------------------
 public interface IEventPublisher
 {
