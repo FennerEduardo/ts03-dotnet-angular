@@ -1,4 +1,5 @@
 {
+  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
   "version": "2",
   "cliVersion": "3.8.0",
   "features": {
@@ -18,9 +19,9 @@
     {
       "filePath": ".dockerignore",
       "type": "test",
-      "checksum": "81525389c36dc1fd779b3b4b16a2a874239910c8585e3fc7207d34ff32dc40ff",
+      "checksum": "1f5bb4da235d0f93669dddf6f5e411eef4adc31a4872e37562f7d4a1f1b9d264",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-12-16T03:43:44.586Z"
     },
     {
       "filePath": ".env.example",
@@ -235,9 +236,9 @@
     {
       "filePath": "prompts/dotnet-saga-execution/brief.md",
       "type": "prompt",
-      "checksum": "d48d17076737809dc0a2c587cd1e1a89a9d44eb6bc79824dd28352e9336ebe79",
+      "checksum": "4f10340df5cf14a080b0962390701af3f7f288e00680a6025d424fdce6d45cfd",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-12-11T01:42:15.372Z"
+      "generatedAt": "2026-12-16T03:43:44.586Z"
     },
     {
       "filePath": "seed.sql",
@@ -336,13 +337,6 @@
       "checksum": "dda973786562aec820150ac88dcb85d4e447ea58ce6980267e1e441155654fcf",
       "feature": "features/dotnet_saga_execution.feature",
       "generatedAt": "2026-11-28T09:47:06.778Z"
-    },
-    {
-      "filePath": "src/Runtime/Accounts.cs",
-      "type": "test",
-      "checksum": "3d6439524afbac3834d46f6f428686c5d7581307b9dad861633c11f2f4195611",
-      "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-11-26T12:42:10.758Z"
     },
     {
       "filePath": "src/Runtime/Brokers.cs",
@@ -466,9 +460,9 @@
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/Steps/OrderProcessingStepDefinitions.cs",
       "type": "test",
-      "checksum": "0bc48d2f9b1a4f69c78f56b2289936c5b0a8cd28718ee326c83304a6af711bb7",
+      "checksum": "3064771777751dd83d0d470d35a843d550876c0241984a053c66c1208a0d9e36",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-10-25T05:07:46.180Z"
+      "generatedAt": "2026-12-16T03:43:44.586Z"
     },
     {
       "filePath": "tests/transactionalsystemdotnetangular.Tests/transactionalsystemdotnetangular.Tests.csproj",
