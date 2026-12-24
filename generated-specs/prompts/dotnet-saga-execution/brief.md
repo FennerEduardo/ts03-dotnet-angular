@@ -4,8 +4,6 @@
 > Quiero procesar un pedido
 > Para ver su estado actualizado en la interfaz
 
-The developer reads Spanish: write explanations and code comments in Spanish; keep the names the specification uses.
-
 ## Goal
 
 Make the scenarios of `features/dotnet_saga_execution.feature` pass in this csharp/aspnet-core project. The feature file is the contract: reviewers and `ghk converge` measure the code against it, so behaviour it does not describe is out of scope, and a scenario that only passes with a placeholder does not count.

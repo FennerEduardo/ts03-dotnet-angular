@@ -1,7 +1,7 @@
 {
-  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
+  "$schema": "https://unpkg.com/gherkin-ai@3.9/schemas/state/inventory.schema.json",
   "version": "2",
-  "cliVersion": "3.8.0",
+  "cliVersion": "3.9.0",
   "features": {
     "features/dotnet_saga_execution.feature": {
       "checksum": "607a9465950b57bfb6ec8acbe151354db67c13a733e3b175cfff4f117104aee7",
@@ -75,9 +75,9 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "90d6d7fac3aacff91adbaad702eb35c9bb2dbf2b3f73cb36c3a5a6b474d86d37",
+      "checksum": "beb9c35cf12c08ad3a0a9e441f754001355f6f92023b3ed67541c77e83259882",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-12-11T01:42:15.372Z"
+      "generatedAt": "2026-12-24T15:21:43.113Z"
     },
     {
       "filePath": "Dockerfile",
@@ -236,9 +236,9 @@
     {
       "filePath": "prompts/dotnet-saga-execution/brief.md",
       "type": "prompt",
-      "checksum": "4f10340df5cf14a080b0962390701af3f7f288e00680a6025d424fdce6d45cfd",
+      "checksum": "6f5d9230971750b09cd1ccb425264eec42a4ca94223135d965a7aba303cdb1f7",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-12-16T03:43:44.586Z"
+      "generatedAt": "2026-12-24T15:21:43.113Z"
     },
     {
       "filePath": "seed.sql",
@@ -362,9 +362,9 @@
     {
       "filePath": "src/Runtime/Contract.cs",
       "type": "test",
-      "checksum": "ec0a5fc68ff7096927593515984ea22b4f3a3b9c4f4844242d3acb3d641e11d9",
+      "checksum": "7342b9d90f383ad77bddc7172ccea54fc19b837b4be6065265852e68711eb5f7",
       "feature": "features/dotnet_saga_execution.feature",
-      "generatedAt": "2026-12-17T15:04:59.350Z"
+      "generatedAt": "2026-12-24T15:21:43.113Z"
     },
     {
       "filePath": "src/Runtime/InboxConsumer.cs",
